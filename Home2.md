@@ -1,1 +1,0 @@
-Modelo-de-GUI-del-sistema-(interfaces-y-transiciones).
